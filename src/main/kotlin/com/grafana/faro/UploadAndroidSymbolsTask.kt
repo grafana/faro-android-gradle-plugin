@@ -134,7 +134,7 @@ abstract class UploadAndroidSymbolsTask : DefaultTask() {
 
         if (collected != null && !collected.isEmpty) {
             logNativeCollection(collected, locateResult)
-            val tempDir = File(project.buildDir, "faro-native-abi-zips").apply {
+            val tempDir = File(buildDir, "faro-native-abi-zips").apply {
                 deleteRecursively()
                 mkdirs()
             }
